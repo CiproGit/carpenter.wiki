@@ -15,11 +15,10 @@ $$n = \frac{t + d}{c + d}$$
 
 We consider $n$ as the integer division and let's call $r$ the reminder of $\frac{t + d}{c + d}$.
 
-Now let's find the coordinates.<br>
+Now let's find the coordinates, considering only the abscissas.<br>
 ![image_3](https://github.com/CiproGit/carpenter/assets/76820530/1dcc35b8-486b-4bb8-94fc-47e6b983013b)
 
-$O$ is the origin of axis, $T$ the center of the table, $A$ the center of the first chair and $B$ the center of the second chair.<br>
-For the abscissas:
+$O$ is the origin of axis, $T$ the center of the table, $A$ the center of the first chair and $B$ the center of the second chair.
 
 $$A.x = O.x + \frac{r}{2} + \frac{c}{2}$$
 
